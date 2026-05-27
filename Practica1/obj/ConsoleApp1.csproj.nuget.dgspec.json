@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\betan\\Downloads\\ConsoleApp1\\ConsoleApp1\\ConsoleApp1.csproj": {}
+    "c:\\Users\\betan\\Downloads\\ConsoleApp1\\Practica1\\ConsoleApp1.csproj": {}
   },
   "projects": {
-    "C:\\Users\\betan\\Downloads\\ConsoleApp1\\ConsoleApp1\\ConsoleApp1.csproj": {
+    "c:\\Users\\betan\\Downloads\\ConsoleApp1\\Practica1\\ConsoleApp1.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\betan\\Downloads\\ConsoleApp1\\ConsoleApp1\\ConsoleApp1.csproj",
+        "projectUniqueName": "c:\\Users\\betan\\Downloads\\ConsoleApp1\\Practica1\\ConsoleApp1.csproj",
         "projectName": "ConsoleApp1",
-        "projectPath": "C:\\Users\\betan\\Downloads\\ConsoleApp1\\ConsoleApp1\\ConsoleApp1.csproj",
+        "projectPath": "c:\\Users\\betan\\Downloads\\ConsoleApp1\\Practica1\\ConsoleApp1.csproj",
         "packagesPath": "C:\\Users\\betan\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\betan\\Downloads\\ConsoleApp1\\ConsoleApp1\\obj\\",
+        "outputPath": "c:\\Users\\betan\\Downloads\\ConsoleApp1\\Practica1\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\betan\\AppData\\Roaming\\NuGet\\NuGet.Config"
